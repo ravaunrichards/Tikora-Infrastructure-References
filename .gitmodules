@@ -1,0 +1,7 @@
+[submodule "Creator-Hub-Live-CHL"]
+	path = upstream/Creator-Hub-Live-CHL
+	url = https://github.com/ravaunrichards/Creator-Hub-Live-CHL.git
+
+[submodule "streambay-video-platform"]
+	path = upstream/streambay-video-platform
+	url = https://github.com/ravaunrichards/streambay-video-platform.git
